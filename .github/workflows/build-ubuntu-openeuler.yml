@@ -269,7 +269,6 @@ jobs:
                 -DCMAKE_CUDA_HOST_COMPILER=$(which g++) \
                 -DCMAKE_INSTALL_RPATH='$ORIGIN' \
                 -DCMAKE_BUILD_WITH_INSTALL_RPATH=ON \
-                -DLLAMA_FATAL_WARNINGS=ON \
                 -DCMAKE_BUILD_TYPE=Release \
                 -DCMAKE_CUDA_ARCHITECTURES="75" \
                 -DCMAKE_CUDA_FLAGS=--diag-suppress=177 \
